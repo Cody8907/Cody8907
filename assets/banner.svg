@@ -37,7 +37,7 @@
     <text x="440" y="152" font-size="24" fill="#e6edf3">whoami</text>
 
     <!-- output -->
-    <text x="120" y="190" font-size="22" fill="#d2a8ff">cody — developer · music producer · automation tinkerer</text>
+    <text x="120" y="190" font-size="22" fill="#d2a8ff">cody — data scientist · AI/ML engineer</text>
 
     <!-- prompt line 2 -->
     <text x="120" y="228" font-size="24" fill="#7ee787">cody8907@github</text>
