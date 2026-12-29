@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" font-family="ui-monospace,'Cascadia Code',Menlo,Consolas,monospace" role="img" aria-label="CURRENT FOCUS">
+<path d="M2 2H1178L1198 22V62H22L2 42Z" fill="#07060f" stroke="#ff2a6d" stroke-width="2"/><path d="M2 2H120" stroke="#fcee0a" stroke-width="5"/>
+<text x="34" y="42" font-size="26" font-weight="700" letter-spacing="4" fill="#ff2a6d">// CURRENT FOCUS</text>
+<g fill="#ff2a6d"><path d="M1060 44L1072 20H1080L1068 44Z" opacity="0.25"/><path d="M1084 44L1096 20H1104L1092 44Z" opacity="0.5"/><path d="M1108 44L1120 20H1128L1116 44Z" opacity="0.75"/><path d="M1132 44L1144 20H1152L1140 44Z" opacity="1"/></g>
+</svg>
