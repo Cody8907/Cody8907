@@ -54,3 +54,9 @@
 | [**PathForge**](https://github.com/Cody8907/PathForge) | Career advisor prototype that maps skills to careers and learning roadmaps | Python, Streamlit |
 | [**ProcurementSystem**](https://github.com/Cody8907/ProcurementSystem) | Web-based procurement system prototype · [live demo](https://procurement-system-delta.vercel.app) | React, TypeScript, Vite |
 | [**Frontend**](https://github.com/Cody8907/Frontend) | Responsive landing page with a multi-currency pricing switcher, built for a competition · [live demo](https://frontend-blank8907.vercel.app) | HTML, CSS, vanilla JS |
+
+<h2><img src="./assets/links.svg" alt="Links" width="100%" /></h2>
+
+<p>
+  <a href="https://www.linkedin.com/in/arulk8907/"><img src="./assets/linkedin.svg" alt="LinkedIn"/></a>
+</p>
